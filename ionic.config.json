@@ -1,0 +1,7 @@
+{
+  "name": "registroPersona",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
